@@ -1,4 +1,4 @@
-- [Home](wiki)
+- ### [Home](wiki)
 
-- [Bankconomy](Bankconomy)
-  - [Minecraft interface](Minecraft-interface)
+- ### [Bankconomy](Bankconomy)
+  - #### [Minecraft interface](Minecraft-interface)
